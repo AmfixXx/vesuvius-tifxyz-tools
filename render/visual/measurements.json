@@ -1,0 +1,1226 @@
+[
+  {
+    "field": 1,
+    "source_node_rc": [
+      220,
+      217
+    ],
+    "source_zyx": [
+      5994.8564453125,
+      4053.73486328125,
+      3387.529296875
+    ],
+    "step1_sha256": "39589367f68eb1075b994cbb3c075c8cefc5c39a1dfa8be4e48f77b504ba5aab",
+    "fresh_step2_sha256": "fb203a655a913fbb593211347d8573339f3be1f45c4f0762e0c72d607bf388fd",
+    "mismatches_by_slice": [
+      38880,
+      0,
+      38664
+    ],
+    "views": [
+      {
+        "requested_side": 32,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            104,
+            104
+          ],
+          [
+            136,
+            136
+          ]
+        ],
+        "size_mm_wh": [
+          0.13876235407544885,
+          0.13909956603233947
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            78,
+            52
+          ],
+          [
+            94,
+            68
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            99,
+            52
+          ],
+          [
+            115,
+            68
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            99,
+            78
+          ],
+          [
+            115,
+            94
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            80,
+            80
+          ],
+          [
+            160,
+            160
+          ]
+        ],
+        "size_mm_wh": [
+          0.346905885188622,
+          0.3477489150808488
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            66,
+            40
+          ],
+          [
+            106,
+            80
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            87,
+            40
+          ],
+          [
+            127,
+            80
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            87,
+            66
+          ],
+          [
+            127,
+            106
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 160,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            40,
+            40
+          ],
+          [
+            200,
+            200
+          ]
+        ],
+        "size_mm_wh": [
+          0.6931737668446709,
+          0.6934689244009749
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            46,
+            20
+          ],
+          [
+            126,
+            100
+          ]
+        ],
+        "size_mm_wh": [
+          0.6912,
+          0.6912
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            67,
+            20
+          ],
+          [
+            147,
+            100
+          ]
+        ],
+        "size_mm_wh": [
+          0.6912,
+          0.6912
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            67,
+            46
+          ],
+          [
+            147,
+            126
+          ]
+        ],
+        "size_mm_wh": [
+          0.6912,
+          0.6912
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 240,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            0,
+            0
+          ],
+          [
+            200,
+            200
+          ]
+        ],
+        "size_mm_wh": [
+          0.8666535507047567,
+          0.8664168718828921
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          40,
+          40
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            26,
+            0
+          ],
+          [
+            128,
+            120
+          ]
+        ],
+        "size_mm_wh": [
+          1.0368,
+          0.8812800000000001
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          18,
+          0
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            47,
+            0
+          ],
+          [
+            167,
+            120
+          ]
+        ],
+        "size_mm_wh": [
+          1.0368,
+          1.0368
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            47,
+            26
+          ],
+          [
+            167,
+            128
+          ]
+        ],
+        "size_mm_wh": [
+          0.8812800000000001,
+          1.0368
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          18
+        ]
+      }
+    ],
+    "render_png_sha256": "b68dbb62d49a97ac3c80e88df24a8f0b2d028cebe94e313473986957b1a5cc20",
+    "section_png_sha256": "5a890d1991ca78ee378cb7f19195827ce00917698d7bf4e3b62ca7679468bf98",
+    "offset_png_sha256": "81c10917298eaa54fedfb03daf6b5c4658b1d12ac8db1e87bf1e8f51114d3dc0"
+  },
+  {
+    "field": 2,
+    "source_node_rc": [
+      229,
+      197
+    ],
+    "source_zyx": [
+      6182.75048828125,
+      4172.97705078125,
+      3767.0390625
+    ],
+    "step1_sha256": "d2faf09ea6b0d5d037877ae5628b98693dd35faffc8a133e9e2895410f70699b",
+    "fresh_step2_sha256": "13b5f8646012f4e122fea42efe21b20a2583e9de76b4180bcc5c3ac6cb86bab1",
+    "mismatches_by_slice": [
+      38806,
+      0,
+      38847
+    ],
+    "views": [
+      {
+        "requested_side": 32,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            104,
+            104
+          ],
+          [
+            136,
+            136
+          ]
+        ],
+        "size_mm_wh": [
+          0.1392446191989289,
+          0.13911440014713183
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            69,
+            48
+          ],
+          [
+            85,
+            64
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            159,
+            48
+          ],
+          [
+            175,
+            64
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            159,
+            69
+          ],
+          [
+            175,
+            85
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            80,
+            80
+          ],
+          [
+            160,
+            160
+          ]
+        ],
+        "size_mm_wh": [
+          0.34811154799732236,
+          0.34778600036782953
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            57,
+            36
+          ],
+          [
+            97,
+            76
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            147,
+            36
+          ],
+          [
+            187,
+            76
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            147,
+            57
+          ],
+          [
+            187,
+            97
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 160,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            40,
+            40
+          ],
+          [
+            200,
+            200
+          ]
+        ],
+        "size_mm_wh": [
+          0.6964900198702302,
+          0.6958284707440348
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            37,
+            16
+          ],
+          [
+            117,
+            96
+          ]
+        ],
+        "size_mm_wh": [
+          0.6912,
+          0.6912
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            127,
+            16
+          ],
+          [
+            207,
+            96
+          ]
+        ],
+        "size_mm_wh": [
+          0.6912,
+          0.6912
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            127,
+            37
+          ],
+          [
+            207,
+            117
+          ]
+        ],
+        "size_mm_wh": [
+          0.6912,
+          0.6912
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 240,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            0,
+            0
+          ],
+          [
+            200,
+            200
+          ]
+        ],
+        "size_mm_wh": [
+          0.8712512585553546,
+          0.8705320726471435
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          40,
+          40
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            17,
+            0
+          ],
+          [
+            128,
+            116
+          ]
+        ],
+        "size_mm_wh": [
+          1.00224,
+          0.95904
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          4,
+          9,
+          0
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            107,
+            0
+          ],
+          [
+            227,
+            116
+          ]
+        ],
+        "size_mm_wh": [
+          1.00224,
+          1.0368
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            107,
+            17
+          ],
+          [
+            227,
+            128
+          ]
+        ],
+        "size_mm_wh": [
+          0.95904,
+          1.0368
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          9
+        ]
+      }
+    ],
+    "render_png_sha256": "a66979677afd2ca09e55c86e8bc01f0c971c9dfbd84f359da17a41b3bc5848db",
+    "section_png_sha256": "2fc0df364b594be47f79b497fc27f642cbb55da0a7628786934c8467576325eb",
+    "offset_png_sha256": "a91dc9b426cb7e8175bbe0003d64952ce62827a27f504fb3d73f379d84298847"
+  },
+  {
+    "field": 3,
+    "source_node_rc": [
+      231,
+      212
+    ],
+    "source_zyx": [
+      6215.75146484375,
+      4065.241455078125,
+      3486.404052734375
+    ],
+    "step1_sha256": "2451a2bab43d3ba8acc300b4c3df29e024f77db8e4564e39bd9cb7e276558d57",
+    "fresh_step2_sha256": "215debc93bd6796eb0a415e4e571eb62fc5e41722264f51b6751114ad9c52e88",
+    "mismatches_by_slice": [
+      39120,
+      0,
+      38915
+    ],
+    "views": [
+      {
+        "requested_side": 32,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            104,
+            104
+          ],
+          [
+            136,
+            136
+          ]
+        ],
+        "size_mm_wh": [
+          0.13993945764444432,
+          0.1401678941453397
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            90,
+            151
+          ],
+          [
+            106,
+            167
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            64,
+            151
+          ],
+          [
+            80,
+            167
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 16,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            64,
+            90
+          ],
+          [
+            80,
+            106
+          ]
+        ],
+        "size_mm_wh": [
+          0.13824,
+          0.13824
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            80,
+            80
+          ],
+          [
+            160,
+            160
+          ]
+        ],
+        "size_mm_wh": [
+          0.34984864411111083,
+          0.35041973536334914
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            78,
+            139
+          ],
+          [
+            118,
+            179
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            52,
+            139
+          ],
+          [
+            92,
+            179
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 40,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            52,
+            78
+          ],
+          [
+            92,
+            118
+          ]
+        ],
+        "size_mm_wh": [
+          0.3456,
+          0.3456
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 160,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            40,
+            40
+          ],
+          [
+            200,
+            200
+          ]
+        ],
+        "size_mm_wh": [
+          0.6991723174137029,
+          0.698743147064446
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            58,
+            119
+          ],
+          [
+            128,
+            199
+          ]
+        ],
+        "size_mm_wh": [
+          0.6912,
+          0.6048
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          10,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            32,
+            119
+          ],
+          [
+            112,
+            199
+          ]
+        ],
+        "size_mm_wh": [
+          0.6912,
+          0.6912
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "requested_side": 80,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            32,
+            58
+          ],
+          [
+            112,
+            128
+          ]
+        ],
+        "size_mm_wh": [
+          0.6048,
+          0.6912
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "requested_side": 240,
+        "plane": "surface",
+        "bounds_rc_half_open": [
+          [
+            0,
+            0
+          ],
+          [
+            200,
+            200
+          ]
+        ],
+        "size_mm_wh": [
+          0.8734427706486366,
+          0.8730042557798032
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          40,
+          40
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "XY",
+        "bounds_rc_half_open": [
+          [
+            38,
+            99
+          ],
+          [
+            128,
+            219
+          ]
+        ],
+        "size_mm_wh": [
+          1.0368,
+          0.7776
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          30,
+          0
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "XZ",
+        "bounds_rc_half_open": [
+          [
+            12,
+            99
+          ],
+          [
+            128,
+            219
+          ]
+        ],
+        "size_mm_wh": [
+          1.0368,
+          1.00224
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          4,
+          0
+        ]
+      },
+      {
+        "requested_side": 120,
+        "plane": "YZ",
+        "bounds_rc_half_open": [
+          [
+            12,
+            38
+          ],
+          [
+            128,
+            128
+          ]
+        ],
+        "size_mm_wh": [
+          0.7776,
+          1.00224
+        ],
+        "clipped_top_left_bottom_right": [
+          0,
+          0,
+          4,
+          30
+        ]
+      }
+    ],
+    "render_png_sha256": "7825f956c7b4df8b2308668c8be195e72a49de16e2368dc5e72a76492032f187",
+    "section_png_sha256": "f292938ac72c163f1021da5a15f6f5f9fa49f327b801a9b8bc1a43cb3c3fa46f",
+    "offset_png_sha256": "e7e811f72268d66391891147d8dd2b6960813a1e432182ecd87983a84447c329"
+  }
+]

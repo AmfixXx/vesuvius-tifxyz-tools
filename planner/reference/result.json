@@ -1,0 +1,134 @@
+{
+  "verdict": "KEEP",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hashes": {
+    "base.py": "ca07d50c0f85639a2dccabc35fac8acb049ad49abb78080924795953ac6cbe37",
+    "candidate.py": "f0625228f1e13b99434f5bf35d72f353d4be3f2a60d6f83ad1188719a649ae63",
+    "sources.json": "b926af54032899dc8c4fea6a324ee31fc951339f489a70b1cf83e6108c2648d6",
+    "evaluate.py": "57c21f025c6b6f07e348fff5d0411eee37b9970d18b7b0ce38d4eb0e9ac42095"
+  },
+  "edge": {
+    "exhaustive": 36,
+    "errors": 10
+  },
+  "fields": [
+    {
+      "field": "pherc0139-w016",
+      "mesh": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0139/segments/20250108000004-w029_2025010827/mesh/20250108000004-on-20260102150214-2.399um.tifxyz/",
+      "rc": [
+        160,
+        160
+      ],
+      "inside": 25600,
+      "full_oob": 0,
+      "mask_sha": "d5f33b0bc274c147ed25ae2027822e04dbeaec5d7262387962b740d72224914f",
+      "plan_sha": "5c20c9a76e1a7c2eaafed31dc84bc07fcece88e4804f35beed3222e87c6f38e7",
+      "occupied": 945,
+      "targets": 3346,
+      "patches": 4759,
+      "contributions": 26768,
+      "controls": {
+        "shift": "d435e10618daca5ea58ee0b241f4b65a5e96b445a8613d35e9348253f585d841",
+        "shuffle_x": "08bbc016a5940db6074be3753366061216400bc97920610ca64acab85a0abd55",
+        "degrade_mask": "208a064cd9f0c2c29d1a44e676fba5e8ac5bfa10b7685052de3e5119d77df56d",
+        "joint_permutation": "5c20c9a76e1a7c2eaafed31dc84bc07fcece88e4804f35beed3222e87c6f38e7"
+      },
+      "base_ms": [
+        210.1375,
+        209.4615,
+        209.9564
+      ],
+      "candidate_ms": [
+        70.7943,
+        70.8419,
+        70.5929
+      ],
+      "tracemalloc_peak_bytes": [
+        1975566,
+        1937232
+      ],
+      "speedup": 2.9657246416731287
+    },
+    {
+      "field": "pherc0814-46527",
+      "mesh": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/segments/20260226000000-46527_2um_try2/mesh/20260226000000-on-20260309142202-2.399um.tifxyz/",
+      "rc": [
+        160,
+        160
+      ],
+      "inside": 25600,
+      "full_oob": 0,
+      "mask_sha": "d5f33b0bc274c147ed25ae2027822e04dbeaec5d7262387962b740d72224914f",
+      "plan_sha": "601e824701b89f156a3faa0445de1cb1bd9846380d72ae9e69dbad256b853f74",
+      "occupied": 866,
+      "targets": 3025,
+      "patches": 4291,
+      "contributions": 24200,
+      "controls": {
+        "shift": "a40e735b0f72f506f791d5a9f49ef43deaed8a25040af54d3296d20ddc43952b",
+        "shuffle_x": "0bc6b92c93eeb5459d0f052a9d505c7d339adae0cd4769cdf791e5f487bfe3bc",
+        "degrade_mask": "2177830a54c9837b03f6b766f52a6e17879b95f5b9a67279f7660a5a275db0c6",
+        "joint_permutation": "601e824701b89f156a3faa0445de1cb1bd9846380d72ae9e69dbad256b853f74"
+      },
+      "base_ms": [
+        191.7126,
+        192.1334,
+        192.7787
+      ],
+      "candidate_ms": [
+        78.3943,
+        64.7715,
+        64.0686
+      ],
+      "tracemalloc_peak_bytes": [
+        1975566,
+        1937232
+      ],
+      "speedup": 2.9663262391638296
+    },
+    {
+      "field": "pherc1667-w029",
+      "mesh": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/mesh/20251212185248-on-20251217075048-2.399um.tifxyz/",
+      "rc": [
+        160,
+        160
+      ],
+      "inside": 25600,
+      "full_oob": 682,
+      "mask_sha": "d5f33b0bc274c147ed25ae2027822e04dbeaec5d7262387962b740d72224914f",
+      "plan_sha": "9b7d29b4d4a33b0b1afbb57d1bd300f9d68d90893054a4de1a0907dc0e7f955f",
+      "occupied": 875,
+      "targets": 3115,
+      "patches": 4449,
+      "contributions": 24920,
+      "controls": {
+        "shift": "8c96bddbe56285cd0950b25a6efa33e724e44f6ed217d7114b78efa3e66d83d0",
+        "shuffle_x": "0e9835ff6095b3cec56a59c2ab084fd0f4694ed9997d825606c32d16d3040562",
+        "degrade_mask": "ce6c75715d3cdcf527f84db82ef9177aa848ee015556d25fefd07877e64a043b",
+        "joint_permutation": "9b7d29b4d4a33b0b1afbb57d1bd300f9d68d90893054a4de1a0907dc0e7f955f"
+      },
+      "base_ms": [
+        201.9887,
+        198.7408,
+        199.0856
+      ],
+      "candidate_ms": [
+        65.4763,
+        66.019,
+        76.0345
+      ],
+      "tracemalloc_peak_bytes": [
+        1975566,
+        1937232
+      ],
+      "speedup": 3.0155803632287674
+    }
+  ],
+  "geomean_speedup": 2.9824525889729827,
+  "speed_gate": true,
+  "memory_gate": true,
+  "stderr": "",
+  "wall_seconds": 26.81299999996554
+}

@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+render/evaluation/
+render/fixtures/
+render/public/
+*.zarr*/
+*.lock
+planner/run*/
+*.pth
+.env

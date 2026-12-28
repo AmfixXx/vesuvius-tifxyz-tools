@@ -1,0 +1,683 @@
+{
+  "scope": "Windows 11 x64, three disjoint PHerc0009B crops, decoded uint8 ZYX values at level zero. Two runs of identical renderer and wrapper.",
+  "executable": "2ae178874a0a99b7bf92c6d3b8caa741448e53dceb6dfc032f68f431bfb94ce6",
+  "wrapper": "6a117f6675b2a41929c28178510500c4c756c47d741a36a7cf7daae44acd6f1b",
+  "replay_script": "be627a2449f0dc333e04591939ea69d06f0eadca98fa7f1e6e8ef32175c4df9a",
+  "cases": [
+    {
+      "id": 0,
+      "input_sha": "17ce1851f06a3d0eab9448fb2a1c43cc98ee0f25b4a271546af26862256ef3f6",
+      "shape": [
+        3,
+        240,
+        240
+      ],
+      "dtype": "uint8",
+      "pixels": 172800,
+      "step1_sha": "39589367f68eb1075b994cbb3c075c8cefc5c39a1dfa8be4e48f77b504ba5aab",
+      "step2_sha": "fb203a655a913fbb593211347d8573339f3be1f45c4f0762e0c72d607bf388fd",
+      "tiles": [
+        "0/0/0",
+        "0/0/1",
+        "0/1/0",
+        "0/1/1"
+      ],
+      "changed_per_slice": [
+        38880,
+        0,
+        38664
+      ],
+      "native_step2_mismatch": 77544,
+      "native_step2_old_delta": 0,
+      "native_step2_attrs": 2.0,
+      "native_scale_um": [
+        [
+          8.64,
+          4.32,
+          4.32
+        ],
+        [
+          17.28,
+          4.32,
+          4.32
+        ]
+      ],
+      "native_missing_recovered": "0/1/1",
+      "damaged_tile": "0/0/0",
+      "wrapper_mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_scale_um": [
+        17.28,
+        4.32,
+        4.32
+      ],
+      "rejected_input": "volume.zarr/0/0/0/0",
+      "native_truncated_tile_fails_decode": true,
+      "repair_checks": [
+        {
+          "mode": "truncated",
+          "tile": "0/0/0",
+          "healthy_tiles": [
+            "0/0/1",
+            "0/1/0",
+            "0/1/1"
+          ],
+          "scale_um": [
+            17.28,
+            4.32,
+            4.32
+          ],
+          "pixel_differences": 0
+        },
+        {
+          "mode": "omitted",
+          "tile": "0/1/1",
+          "healthy_tiles": [
+            "0/0/0",
+            "0/0/1",
+            "0/1/0"
+          ],
+          "scale_um": [
+            17.28,
+            4.32,
+            4.32
+          ],
+          "pixel_differences": 0
+        }
+      ],
+      "elapsed_s": [
+        [
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.14,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.109,
+            "exit": 0
+          },
+          {
+            "action": "rendered",
+            "seconds": 6.234,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 0.985,
+            "exit": 0
+          },
+          {
+            "action": "rebuilt",
+            "seconds": 1.375,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.453,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.531,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.109,
+            "exit": 0
+          },
+          {
+            "action": "reject",
+            "seconds": 0.797,
+            "exit": 1
+          }
+        ],
+        [
+          {
+            "action": "stock",
+            "seconds": 0.14,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.109,
+            "exit": 0
+          },
+          {
+            "action": "rendered",
+            "seconds": 1.39,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 0.953,
+            "exit": 0
+          },
+          {
+            "action": "rebuilt",
+            "seconds": 1.36,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.453,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.437,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.0,
+            "exit": 0
+          },
+          {
+            "action": "reject",
+            "seconds": 0.703,
+            "exit": 1
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "input_sha": "23edae2bce673e658a78860308ad8bd3940fc23b61e334913de8d60f4f40924c",
+      "shape": [
+        3,
+        240,
+        240
+      ],
+      "dtype": "uint8",
+      "pixels": 172800,
+      "step1_sha": "d2faf09ea6b0d5d037877ae5628b98693dd35faffc8a133e9e2895410f70699b",
+      "step2_sha": "13b5f8646012f4e122fea42efe21b20a2583e9de76b4180bcc5c3ac6cb86bab1",
+      "tiles": [
+        "0/0/0",
+        "0/0/1",
+        "0/1/0",
+        "0/1/1"
+      ],
+      "changed_per_slice": [
+        38806,
+        0,
+        38847
+      ],
+      "native_step2_mismatch": 77653,
+      "native_step2_old_delta": 0,
+      "native_step2_attrs": 2.0,
+      "native_scale_um": [
+        [
+          8.64,
+          4.32,
+          4.32
+        ],
+        [
+          17.28,
+          4.32,
+          4.32
+        ]
+      ],
+      "native_missing_recovered": "0/1/1",
+      "damaged_tile": "0/0/0",
+      "wrapper_mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_scale_um": [
+        17.28,
+        4.32,
+        4.32
+      ],
+      "rejected_input": "volume.zarr/0/0/0/0",
+      "native_truncated_tile_fails_decode": true,
+      "repair_checks": [
+        {
+          "mode": "truncated",
+          "tile": "0/0/0",
+          "healthy_tiles": [
+            "0/0/1",
+            "0/1/0",
+            "0/1/1"
+          ],
+          "scale_um": [
+            17.28,
+            4.32,
+            4.32
+          ],
+          "pixel_differences": 0
+        },
+        {
+          "mode": "omitted",
+          "tile": "0/1/1",
+          "healthy_tiles": [
+            "0/0/0",
+            "0/0/1",
+            "0/1/0"
+          ],
+          "scale_um": [
+            17.28,
+            4.32,
+            4.32
+          ],
+          "pixel_differences": 0
+        }
+      ],
+      "elapsed_s": [
+        [
+          {
+            "action": "stock",
+            "seconds": 0.14,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.156,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.141,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "rendered",
+            "seconds": 1.485,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.047,
+            "exit": 0
+          },
+          {
+            "action": "rebuilt",
+            "seconds": 1.563,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.516,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.532,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.047,
+            "exit": 0
+          },
+          {
+            "action": "reject",
+            "seconds": 0.688,
+            "exit": 1
+          }
+        ],
+        [
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.109,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.109,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.11,
+            "exit": 0
+          },
+          {
+            "action": "rendered",
+            "seconds": 1.36,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.016,
+            "exit": 0
+          },
+          {
+            "action": "rebuilt",
+            "seconds": 1.375,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.437,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.437,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.016,
+            "exit": 0
+          },
+          {
+            "action": "reject",
+            "seconds": 0.687,
+            "exit": 1
+          }
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "input_sha": "b053f00f7c8ebc41a67df34dfac4dcbf42b523c518600392613512e445be3e32",
+      "shape": [
+        3,
+        240,
+        240
+      ],
+      "dtype": "uint8",
+      "pixels": 172800,
+      "step1_sha": "2451a2bab43d3ba8acc300b4c3df29e024f77db8e4564e39bd9cb7e276558d57",
+      "step2_sha": "215debc93bd6796eb0a415e4e571eb62fc5e41722264f51b6751114ad9c52e88",
+      "tiles": [
+        "0/0/0",
+        "0/0/1",
+        "0/1/0",
+        "0/1/1"
+      ],
+      "changed_per_slice": [
+        39120,
+        0,
+        38915
+      ],
+      "native_step2_mismatch": 78035,
+      "native_step2_old_delta": 0,
+      "native_step2_attrs": 2.0,
+      "native_scale_um": [
+        [
+          8.64,
+          4.32,
+          4.32
+        ],
+        [
+          17.28,
+          4.32,
+          4.32
+        ]
+      ],
+      "native_missing_recovered": "0/1/1",
+      "damaged_tile": "0/0/0",
+      "wrapper_mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_scale_um": [
+        17.28,
+        4.32,
+        4.32
+      ],
+      "rejected_input": "volume.zarr/0/0/0/0",
+      "native_truncated_tile_fails_decode": true,
+      "repair_checks": [
+        {
+          "mode": "truncated",
+          "tile": "0/0/0",
+          "healthy_tiles": [
+            "0/0/1",
+            "0/1/0",
+            "0/1/1"
+          ],
+          "scale_um": [
+            17.28,
+            4.32,
+            4.32
+          ],
+          "pixel_differences": 0
+        },
+        {
+          "mode": "omitted",
+          "tile": "0/1/1",
+          "healthy_tiles": [
+            "0/0/0",
+            "0/0/1",
+            "0/1/0"
+          ],
+          "scale_um": [
+            17.28,
+            4.32,
+            4.32
+          ],
+          "pixel_differences": 0
+        }
+      ],
+      "elapsed_s": [
+        [
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.11,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.109,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.11,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "rendered",
+            "seconds": 1.469,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 0.985,
+            "exit": 0
+          },
+          {
+            "action": "rebuilt",
+            "seconds": 1.453,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.593,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.547,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.062,
+            "exit": 0
+          },
+          {
+            "action": "reject",
+            "seconds": 0.766,
+            "exit": 1
+          }
+        ],
+        [
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.11,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.109,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.11,
+            "exit": 0
+          },
+          {
+            "action": "stock",
+            "seconds": 0.125,
+            "exit": 0
+          },
+          {
+            "action": "rendered",
+            "seconds": 1.453,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.0,
+            "exit": 0
+          },
+          {
+            "action": "rebuilt",
+            "seconds": 1.391,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.5,
+            "exit": 0
+          },
+          {
+            "action": "repaired",
+            "seconds": 1.469,
+            "exit": 0
+          },
+          {
+            "action": "reused",
+            "seconds": 1.0,
+            "exit": 0
+          },
+          {
+            "action": "reject",
+            "seconds": 0.687,
+            "exit": 1
+          }
+        ]
+      ]
+    }
+  ],
+  "native_step2_differences": 233232,
+  "positions": 518400,
+  "verification": "The published replay reproduced the counts, decoded array hashes and ten PNGs from the initial test."
+}

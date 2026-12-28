@@ -1,0 +1,7 @@
+Source https://raw.githubusercontent.com/ScrollPrize/villa/9adb258d71716921549a73e20a0c6a15cc195cf9/vesuvius/src/vesuvius/ink_detection/inference/infer_full3d_tifxyz.py
+Base SHA-256 ca07d50c0f85639a2dccabc35fac8acb049ad49abb78080924795953ac6cbe37
+Patch SHA-256 fabe886472df4515df13b0903a468e3e08456d426c511df4c3cbcf631bad2a3f
+git version 2.56.0.windows.4
+git -c core.autocrlf=false apply --check planner.patch OK
+git -c core.autocrlf=false apply planner.patch OK
+Candidate SHA-256 f0625228f1e13b99434f5bf35d72f353d4be3f2a60d6f83ad1188719a649ae63
